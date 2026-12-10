@@ -1,1 +1,0 @@
-function e(e,t){if(!e||/^(?:https?:)?\/\//i.test(e)||e.includes(`/_opt/`))return;let n=e.split(/[?#]/,1)[0].match(/^(.*?)(\/media\/.+\.(?:jpe?g|png))$/i);if(!n)return;let[,r,i]=n;if(!i.startsWith(`/media/logos/`))return`${r}/_opt/${t}${i}.webp`}export{e as t};

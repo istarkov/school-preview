@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content="2; url=https://pestovo.poke-method.work/" />
+    <title>Перенаправление — Школа Пестово</title>
+    <script>
+      (function () {
+        var origin = "https://pestovo.poke-method.work";
+        var prefix = "/school-preview";
+        var path = location.pathname || "/";
+        if (path === prefix || path.indexOf(prefix + "/") === 0) {
+          path = path.slice(prefix.length) || "/";
+        }
+        var target = origin + path + location.search + location.hash;
+        try {
+          location.replace(target);
+        } catch (e) {
+          location.href = target;
+        }
+      })();
+    </script>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: #f6f4ee;
+        color: #18231d;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.5;
+      }
+      main {
+        max-width: 480px;
+        padding: 32px;
+        background: #ffffff;
+        border: 1px solid #e3dfd4;
+        border-radius: 12px;
+      }
+      p.eyebrow {
+        margin: 0 0 8px;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #5b6860;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 24px;
+        font-weight: 600;
+      }
+      p {
+        margin: 0 0 20px;
+        color: #46534b;
+      }
+      a.btn {
+        display: inline-block;
+        padding: 10px 18px;
+        background: #1e4434;
+        color: #f6f4ee;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 500;
+      }
+      a.btn:hover { background: #153326; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">ЧУ ОО «Школа Пестово»</p>
+      <h1>Превью сайта переехало</h1>
+      <p>
+        Актуальная версия сайта теперь размещена на Yandex Cloud и открывается по новому адресу:
+      </p>
+      <a class="btn" id="redirect-link" href="https://pestovo.poke-method.work/">
+        Перейти на pestovo.poke-method.work →
+      </a>
+    </main>
+    <script>
+      (function () {
+        var origin = "https://pestovo.poke-method.work";
+        var prefix = "/school-preview";
+        var path = location.pathname || "/";
+        if (path === prefix || path.indexOf(prefix + "/") === 0) {
+          path = path.slice(prefix.length) || "/";
+        }
+        var link = document.getElementById("redirect-link");
+        if (link) link.setAttribute("href", origin + path + location.search + location.hash);
+      })();
+    </script>
+  </body>
+</html>
